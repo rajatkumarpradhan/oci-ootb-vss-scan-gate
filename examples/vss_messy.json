@@ -1,0 +1,14 @@
+{
+  "today": "2026-11-30",
+  "alarm_on_critical": false,
+  "targets": [
+    {"name": "prod-web-fleet", "state": "ACTIVE", "scan_recipe": "weekly-agent",
+     "schedule_days": 7, "last_scan": "2026-11-10", "open_critical_cves": 3},
+    {"name": "batch-workers", "state": "ACTIVE", "scan_recipe": null,
+     "schedule_days": 7, "last_scan": null, "open_critical_cves": 0},
+    {"name": "dev-box", "state": "ACTIVE", "scan_recipe": "weekly-agent",
+     "schedule_days": 7, "last_scan": null, "open_critical_cves": 1},
+    {"name": "retired-2024", "state": "DISABLED", "scan_recipe": null,
+     "schedule_days": 7, "last_scan": "2024-12-01", "open_critical_cves": 9}
+  ]
+}
